@@ -369,7 +369,7 @@
   ],
   "patch": {
     "baseVersion": "1.11.7",
-    "url": "https://github.com/XFD123456/lx-music-mobile/releases/download/v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+    "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
       "arm64-v8a": "c00c631fe0074681bf8db8ceb2a9151153f5fa56c7620dde3afa013f1e212bf0",
       "armeabi-v7a": "aa5564d7001eb31f1c4b6bdcaf6d291db12c0adc3b7b0a6f7649dc5dbac366fc",
