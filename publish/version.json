@@ -359,9 +359,9 @@
     "baseVersion": "1.11.5",
     "url": "https://github.com/XFD123456/lx-music-mobile/releases/download/v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
-      "arm64-v8a": "822f41bc887490759f642152011d1fcca1f1d99e635ef84d329ed1468c472085",
-      "armeabi-v7a": "dd859338f9c9b4455aa60897e0f2e780319681122f453a0e359fda1b50dd9cf9",
-      "universal": "5e0ee87b9e638132b53a4870377cd7078c217a4ba2c3390e55dc15255e6662c9"
+      "arm64-v8a": "b422199702190613f21a224be82bc1cd120e17ef54d8201f64f7dd8c7855ba48",
+      "armeabi-v7a": "b8fe384d84bf7f7b564a1e380c61d51af2cbf248cbfe42bfcff22b5bb782dbd6",
+      "universal": "79f2ad76cf363afaeef25160c278f48c02f85af3760731cbdf9b3e5a0134fe50"
     }
   }
 }
