@@ -1,7 +1,11 @@
 {
-  "version": "1.12.0",
-  "desc": "X music v1.12.0\n\n本次更新\n- 更新方式调整：不再主动弹出更新提示，改为 WiFi 下静默下载，下载完成后才提示安装\n- 修复更新有时全量、有时增量的问题（差分包续传缺陷导致合成校验失败后回退全量）\n- 修复下载进度忽大忽小：分母锁定、去除归零跳变，并修复速度/剩余时间恒为 0 的问题\n- 修复多入口检查时静默下载与手动下载互相打断的问题\n- 设置页可直接查看更新日志、手动检查、就地下载/安装，检查期间防重复点击\n- 沿用：增量合成 SHA-256 校验，失败自动回退全量\n\n提示：与旧版签名一致，可直接覆盖安装。",
+  "version": "1.12.1",
+  "desc": "X music v1.12.1\n\n本次更新\n- 更新机制重构：一次升级后，今后任意近期版本都能自动走增量更新，不再受单一基准版本限制\n- 增量差分包增加 GitHub 保底下载源，jsDelivr 偶发失败时自动回退，避免误走全量\n- 差分包生成与合成全量校验，确保每个基准版本都能正确合成出正式包\n\n沿用：WiFi 静默下载、下载完成后提示安装、SHA-256 校验失败回退全量、进度稳定显示。\n\n提示：与旧版签名一致，可直接覆盖安装。",
   "history": [
+    {
+      "version": "1.12.0",
+      "desc": "X music v1.12.0\n\n本次更新\n- 更新方式调整：不再主动弹出更新提示，改为 WiFi 下静默下载，下载完成后才提示安装\n- 修复更新有时全量、有时增量的问题（差分包续传缺陷导致合成校验失败后回退全量）\n- 修复下载进度忽大忽小：分母锁定、去除归零跳变，并修复速度/剩余时间恒为 0 的问题\n- 修复多入口检查时静默下载与手动下载互相打断的问题\n- 设置页可直接查看更新日志、手动检查、就地下载/安装，检查期间防重复点击\n- 沿用：增量合成 SHA-256 校验，失败自动回退全量\n\n提示：与旧版签名一致，可直接覆盖安装。"
+    },
     {
       "version": "1.11.9",
       "desc": "X music v1.11.9\n\n本次更新\n- 设置页新增更新日志展示，可直接查看最新版本更新说明\n- 「重新检查」点击后显示「检查中」提示，检查期间按钮禁用，避免重复点击\n- 修复增量更新基准不匹配导致的全量下载问题，v1.11.7 用户升级走约 1.7MB 差分包\n- 修复更新下载进度条在部分主题下不可见的问题\n- 增量合成后 SHA-256 校验，失败自动回退全量\n\n提示：与旧版签名一致，可直接覆盖安装。"
@@ -372,12 +376,50 @@
     }
   ],
   "patch": {
-    "baseVersion": "1.11.9",
+    "baseVersion": "1.12.0",
     "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
-      "arm64-v8a": "323ebb96c3c420910b6cde7db8c754ad66e98992109f85b8c87484f7d06e5057",
-      "armeabi-v7a": "0afd7513f63f6b3a49beb306b96d86cfed36bb3063d323b762a1527bbdeed275",
-      "universal": "ff53acdde5c38de3e794580cabe6f03bf7b00e60ba355baefc77b66b98ff8309"
+      "arm64-v8a": "8ff57d42a2673d72c250629270579814eaaaf5565341513669e9f00a8b7c37e3",
+      "armeabi-v7a": "d10fb9f94f6c4304906d884b307ef995920efcf3f5baa8e369b1476ee4d22ee8",
+      "universal": "869796e358cf4199eb40251e65cfd9ca7a63002fa64fca00ee8e2b262e3be89e"
     }
-  }
+  },
+  "patches": [
+    {
+      "baseVersion": "1.12.0",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "8ff57d42a2673d72c250629270579814eaaaf5565341513669e9f00a8b7c37e3",
+        "armeabi-v7a": "d10fb9f94f6c4304906d884b307ef995920efcf3f5baa8e369b1476ee4d22ee8",
+        "universal": "869796e358cf4199eb40251e65cfd9ca7a63002fa64fca00ee8e2b262e3be89e"
+      }
+    },
+    {
+      "baseVersion": "1.11.9",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "8ff57d42a2673d72c250629270579814eaaaf5565341513669e9f00a8b7c37e3",
+        "armeabi-v7a": "d10fb9f94f6c4304906d884b307ef995920efcf3f5baa8e369b1476ee4d22ee8",
+        "universal": "869796e358cf4199eb40251e65cfd9ca7a63002fa64fca00ee8e2b262e3be89e"
+      }
+    },
+    {
+      "baseVersion": "1.11.8",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "8ff57d42a2673d72c250629270579814eaaaf5565341513669e9f00a8b7c37e3",
+        "armeabi-v7a": "d10fb9f94f6c4304906d884b307ef995920efcf3f5baa8e369b1476ee4d22ee8",
+        "universal": "869796e358cf4199eb40251e65cfd9ca7a63002fa64fca00ee8e2b262e3be89e"
+      }
+    },
+    {
+      "baseVersion": "1.11.7",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "8ff57d42a2673d72c250629270579814eaaaf5565341513669e9f00a8b7c37e3",
+        "armeabi-v7a": "d10fb9f94f6c4304906d884b307ef995920efcf3f5baa8e369b1476ee4d22ee8",
+        "universal": "869796e358cf4199eb40251e65cfd9ca7a63002fa64fca00ee8e2b262e3be89e"
+      }
+    }
+  ]
 }
