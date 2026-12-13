@@ -372,7 +372,7 @@
     }
   ],
   "patch": {
-    "baseVersion": "1.11.7",
+    "baseVersion": "1.11.9",
     "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
       "arm64-v8a": "323ebb96c3c420910b6cde7db8c754ad66e98992109f85b8c87484f7d06e5057",
