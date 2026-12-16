@@ -1,6 +1,6 @@
 {
   "version": "1.12.9",
-  "desc": "X music 验证专用 v1.12.9（真机增量验证包）\n\n仅用于验证 1.12.8 → 1.12.9 增量升级链路：\n- 只尝试当前安装版本精确匹配的单一差分包，不再遍历 10 个基准导致弱网反复下载；\n- 差分包约 1.7MB，合成后按目标 APK 的 SHA-256 校验；\n- 本配置位于 verify-1129 分支，不影响正式 v1.12.8 更新源，也不是正式发布。\n\n提示：本验证包 versionCode=107，安装后如需回到正式 1.12.8，普通安装器可能无法降级，需要 adb -d 安装正式包或卸载后重装（注意先备份数据）。",
+  "desc": "X music 验证专用 v1.12.9（真机增量验证包，非正式发布）\n\n仅用于验证 1.12.8 → 1.12.9 增量升级链路：\n- 只尝试当前安装版本精确匹配的单一差分包；\n- 差分包约 1.7MB，合成后按目标 APK 的 SHA-256 校验；\n- 本配置位于 verify-1129 分支/预发布源，不影响正式 v1.12.8 更新源。\n\n提示：验证包 versionCode=107，安装后如需回到正式 1.12.8，普通安装器可能无法降级，需要 adb -d 安装正式包或卸载后重装（先备份数据）。",
   "history": [
     {
       "version": "1.12.8",
@@ -10,7 +10,7 @@
   "patches": [
     {
       "baseVersion": "1.12.8",
-      "url": "https://raw.githubusercontent.com/XFD123456/lx-music-mobile/verify-1129/verify-assets/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://github.com/XFD123456/lx-music-mobile/releases/download/verify-1129/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "b930636088e23bd188a209f417c1068af9ec706ae3eb6360535d9c3c9e91122e"
       }
@@ -18,14 +18,14 @@
   ],
   "patch": {
     "baseVersion": "1.12.8",
-    "url": "https://raw.githubusercontent.com/XFD123456/lx-music-mobile/verify-1129/verify-assets/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+    "url": "https://github.com/XFD123456/lx-music-mobile/releases/download/verify-1129/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
       "arm64-v8a": "b930636088e23bd188a209f417c1068af9ec706ae3eb6360535d9c3c9e91122e"
     }
   },
   "verify": {
     "purpose": "incremental-update-real-device-test",
-    "patchSha256": "7743b95d481ca98ea5b613cafe9c8cb673c513fe8a1cb6a9760b8447d94f0228",
-    "targetApkUrl": "https://raw.githubusercontent.com/XFD123456/lx-music-mobile/verify-1129/verify-assets/lx-music-mobile-v{version}-{abi}.apk"
+    "tag": "verify-1129",
+    "targetApkUrl": "https://github.com/XFD123456/lx-music-mobile/releases/download/verify-1129/lx-music-mobile-v{version}-{abi}.apk"
   }
 }
