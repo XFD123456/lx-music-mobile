@@ -430,7 +430,7 @@
   "patches": [
     {
       "baseVersion": "1.12.13",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -439,7 +439,7 @@
     },
     {
       "baseVersion": "1.12.12",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -448,7 +448,7 @@
     },
     {
       "baseVersion": "1.12.11",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -457,7 +457,7 @@
     },
     {
       "baseVersion": "1.12.10",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -466,7 +466,7 @@
     },
     {
       "baseVersion": "1.12.9",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -475,7 +475,7 @@
     },
     {
       "baseVersion": "1.12.8",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -484,7 +484,7 @@
     },
     {
       "baseVersion": "1.12.7",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -493,7 +493,7 @@
     },
     {
       "baseVersion": "1.12.6",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -502,7 +502,7 @@
     },
     {
       "baseVersion": "1.12.5",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -511,7 +511,7 @@
     },
     {
       "baseVersion": "1.12.4",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -520,7 +520,7 @@
     },
     {
       "baseVersion": "1.12.3",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -529,7 +529,7 @@
     },
     {
       "baseVersion": "1.12.2",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -538,7 +538,7 @@
     },
     {
       "baseVersion": "1.12.1",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -547,7 +547,7 @@
     },
     {
       "baseVersion": "1.12.0",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -556,7 +556,7 @@
     },
     {
       "baseVersion": "1.11.9",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -565,7 +565,7 @@
     },
     {
       "baseVersion": "1.11.8",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
         "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
         "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
@@ -575,7 +575,7 @@
   ],
   "patch": {
     "baseVersion": "1.12.0",
-    "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-1.12.1-to-{version}-{abi}.bin",
+    "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v1.12.14r2/lx-music-mobile-patch-1.12.1-to-{version}-{abi}.bin",
     "newSha256": {
       "arm64-v8a": "4cc24a49914232e9f222569b7a816213d7f1fefe111795a574ff34a2b144951f",
       "armeabi-v7a": "959e0faf5dd211a1e10bfb92d5fd231ff3e62f492896ef6b31fa4506f4734656",
