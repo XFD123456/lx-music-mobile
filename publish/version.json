@@ -1,7 +1,11 @@
 {
-  "version": "1.12.11",
-  "desc": "X music v1.12.11\n\n本次更新\n- WiFi 下自动静默下载新版本时，软件更新页现在会实时显示下载进度（已下载大小/速度），\n  不再\"毫无反应直接提示安装\"；下载完成后仍会弹窗提示安装。\n\n- 修复部分源使用分块传输（无 Content-Length）时进度显示为 0B/0B 的问题，改显示\"已下载 XXX\"。\n\n- 保留 1.12.10 的全部改进：微信联系人式字母索引滑动定位、增量升级只匹配当前版本差分包、\n  升级链路修复、安装前 APK 版本校验、跨设备共享升级包、竖屏设置点击分类、\n  歌曲列表固定按名称升序、菜单精简、URL 缓存 TTL。\n\n提示：与旧版签名一致，可直接覆盖安装。",
+  "version": "1.12.12",
+  "desc": "X music v1.12.12\n\n本次更新\n- 修复部分设备静默下载完成后弹窗显示\"安装包已经下载完毕\"，但点安装提示\"没有安装包\"的问题：\n  安装时按真实版本扫描缓存目录定位安装包；若缓存包被系统清理或路径异常，点安装会自动重新下载后再装。\n\n- 保留 1.12.11 的全部改进：WiFi 静默下载实时显示进度、分块传输进度兜底、微信联系人式字母索引、\n  增量升级只匹配当前版本差分包、安装前 APK 版本校验、跨设备共享升级包、竖屏设置点击分类、\n  歌曲列表固定按名称升序、菜单精简、URL 缓存 TTL。\n\n提示：与旧版签名一致，可直接覆盖安装。",
   "history": [
+    {
+      "version": "1.12.11",
+      "desc": "X music v1.12.11\n\n本次更新\n- WiFi 下自动静默下载新版本时，软件更新页现在会实时显示下载进度（已下载大小/速度），\n  不再\"毫无反应直接提示安装\"；下载完成后仍会弹窗提示安装。\n\n- 修复部分源使用分块传输（无 Content-Length）时进度显示为 0B/0B 的问题，改显示\"已下载 XXX\"。\n\n- 保留 1.12.10 的全部改进：微信联系人式字母索引滑动定位、增量升级只匹配当前版本差分包、\n  升级链路修复、安装前 APK 版本校验、跨设备共享升级包、竖屏设置点击分类、\n  歌曲列表固定按名称升序、菜单精简、URL 缓存 TTL。\n\n提示：与旧版签名一致，可直接覆盖安装。"
+    },
     {
       "version": "1.12.10",
       "desc": "X music v1.12.10\n\n本次更新\n- 列表右侧字母索引改为微信联系人式滑动：触摸区扩大、展示完整 A-Z#，\n  手指沿索引条拖动即可连续定位并弹出大字提示，松手后自动隐藏。\n\n- 保留并延续 1.12.9 的全部改进：增量升级只匹配当前版本差分包、避免弱网下回退全量；\n  升级链路修复、安装前 APK 版本校验、跨设备共享升级包、竖屏设置点击分类、\n  歌曲列表固定按名称升序、菜单精简、URL 缓存 TTL。\n\n提示：与旧版签名一致，可直接覆盖安装。"
@@ -417,120 +421,129 @@
   ],
   "patches": [
     {
+      "baseVersion": "1.12.11",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
+      }
+    },
+    {
       "baseVersion": "1.12.10",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.9",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.8",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.7",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.6",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.5",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.4",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.3",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.2",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.1",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.12.0",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.11.9",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     },
     {
       "baseVersion": "1.11.8",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-        "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-        "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+        "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+        "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+        "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
       }
     }
   ],
@@ -538,9 +551,9 @@
     "baseVersion": "1.12.0",
     "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-1.12.1-to-{version}-{abi}.bin",
     "newSha256": {
-      "arm64-v8a": "2decdef43bad78a3582649ff6e7e5108f25bd9c864770d4b38682edbea7e8c48",
-      "armeabi-v7a": "d9bb2daff8b07fbde40d81faf0efb3218d4eb4ea3b18577fadcd55fcb7db49ae",
-      "universal": "49ea5936fa036d19895dc00ddb8a9ed4ac3663c86e452f1981212a3a41f1e408"
+      "arm64-v8a": "04b3fc16c516317f73474cbe6230604b788799e60659b567a86bde052ea08ffd",
+      "armeabi-v7a": "da04d5f3ee693d33a35c7be0056840cd8f78671a5a713f17b2ca139a756fd87d",
+      "universal": "8d3d26345042671a383791df07e1a060ab00a15e747473d2073c90fc0ad52288"
     }
   }
 }
