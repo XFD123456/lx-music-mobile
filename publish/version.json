@@ -1,7 +1,11 @@
 {
-  "version": "1.12.16",
-  "desc": "X music v1.12.16\n\n本次更新\n- 修复在线歌单/排行榜：点\"全部播放\"后再点歌单内的歌曲，播放队列不再脱离当前歌单；\n  点\"下一曲\"会继续在该在线歌单内按选定模式（顺序/循环等）播放。\n\n保留 1.12.15 及之前全部改进：字母索引定位到中文拼音分组、仅从 1.12.14 起支持差分升级、\n更新下载竞态修复、进度全面可见、弱网优先重试差分、字母索引不遮挡三点菜单、立体鲜亮新图标、\n跨设备共享升级包、菜单精简、歌曲列表按名称升序、URL 缓存 TTL 等。\n\n提示：与旧版签名一致，可直接覆盖安装。",
+  "version": "1.12.17",
+  "desc": "X music v1.12.17\n\n本次更新\n- 修复在线歌单/排行榜顺序/循环播放：从随机模式切回顺序或循环模式后，\n  已播放列表残留会导致点\"下一曲\"跳到当前歌单之外的歌曲；\n  现在非随机模式不再使用残留的已播放记录，下一曲严格在当前歌单内顺序/循环播放。\n\n保留 1.12.16 及之前全部改进：在线歌单点歌保持歌单队列、字母索引定位到中文拼音分组、\n仅从 1.12.14 起支持差分升级、更新下载竞态修复、进度全面可见、弱网优先重试差分、\n字母索引不遮挡三点菜单、立体鲜亮新图标、跨设备共享升级包、菜单精简、歌曲列表按名称升序等。\n\n提示：与旧版签名一致，可直接覆盖安装。",
   "history": [
+    {
+      "version": "1.12.16",
+      "desc": "X music v1.12.16\n\n本次更新\n- 修复在线歌单/排行榜：点\"全部播放\"后再点歌单内的歌曲，播放队列不再脱离当前歌单；\n  点\"下一曲\"会继续在该在线歌单内按选定模式（顺序/循环等）播放。\n\n保留 1.12.15 及之前全部改进：字母索引定位到中文拼音分组、仅从 1.12.14 起支持差分升级、\n更新下载竞态修复、进度全面可见、弱网优先重试差分、字母索引不遮挡三点菜单、立体鲜亮新图标、\n跨设备共享升级包、菜单精简、歌曲列表按名称升序、URL 缓存 TTL 等。\n\n提示：与旧版签名一致，可直接覆盖安装。"
+    },
     {
       "version": "1.12.15",
       "desc": "X music v1.12.15\n\n本次更新\n- 修复歌曲列表字母索引：点某个字母现在定位到该字母拼音开头的中文歌曲，\n  不再错误跳到同字母的英文歌曲（如点 N 跳到 \"Never...\" 而非 \"那/你/能...\"）。\n  排序规则不变：有中文拼音分组时优先定位中文，没有才回退英文/数字分组。\n- 增量升级调整：仅从 1.12.14 升级支持差分包（约 1.7MB）；\n  更早版本请下载全量安装包升级。\n\n保留 1.12.14 及之前全部改进：更新下载竞态修复、进度全面可见、弱网优先重试差分、\n字母索引不遮挡三点菜单、立体鲜亮新图标、微信联系人式字母索引、点安装 APK 版本校验、\n跨设备共享升级包、菜单精简、歌曲列表按名称升序、URL 缓存 TTL 等。\n\n提示：与旧版签名一致，可直接覆盖安装。"
@@ -437,31 +441,22 @@
   ],
   "patches": [
     {
-      "baseVersion": "1.12.15",
+      "baseVersion": "1.12.16",
       "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
       "newSha256": {
-        "arm64-v8a": "71ce9fffde8d5fb4074b72bebfee10b9e5e8b7cc24fdd7fc3f13d37e605b97d1",
-        "armeabi-v7a": "d8ad5d56139901678acf2cf20bb88f495cd7f209eb50c11aa553987519db4f93",
-        "universal": "2996024c1aab7bf871b68478c35acea1b854cd285fd752f0ceb119751463194d"
-      }
-    },
-    {
-      "baseVersion": "1.12.14",
-      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
-      "newSha256": {
-        "arm64-v8a": "71ce9fffde8d5fb4074b72bebfee10b9e5e8b7cc24fdd7fc3f13d37e605b97d1",
-        "armeabi-v7a": "d8ad5d56139901678acf2cf20bb88f495cd7f209eb50c11aa553987519db4f93",
-        "universal": "2996024c1aab7bf871b68478c35acea1b854cd285fd752f0ceb119751463194d"
+        "arm64-v8a": "2dbd93bec43011e9de798da9aa942c5ecf21ef7f93632f1f16959af1c4896a90",
+        "armeabi-v7a": "32fcf801036c030a9dae7bd4d174ddd3ebf82ccc82586e74d869151755de2d59",
+        "universal": "eef795298d7ead3a8d87e67a1548073777cfb82d2a5b19cbffe391fc375c25b2"
       }
     }
   ],
   "patch": {
-    "baseVersion": "1.12.15",
+    "baseVersion": "1.12.16",
     "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
     "newSha256": {
-      "arm64-v8a": "71ce9fffde8d5fb4074b72bebfee10b9e5e8b7cc24fdd7fc3f13d37e605b97d1",
-      "armeabi-v7a": "d8ad5d56139901678acf2cf20bb88f495cd7f209eb50c11aa553987519db4f93",
-      "universal": "2996024c1aab7bf871b68478c35acea1b854cd285fd752f0ceb119751463194d"
+      "arm64-v8a": "2dbd93bec43011e9de798da9aa942c5ecf21ef7f93632f1f16959af1c4896a90",
+      "armeabi-v7a": "32fcf801036c030a9dae7bd4d174ddd3ebf82ccc82586e74d869151755de2d59",
+      "universal": "eef795298d7ead3a8d87e67a1548073777cfb82d2a5b19cbffe391fc375c25b2"
     }
   }
 }
