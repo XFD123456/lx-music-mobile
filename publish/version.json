@@ -444,6 +444,15 @@
         "armeabi-v7a": "d8ad5d56139901678acf2cf20bb88f495cd7f209eb50c11aa553987519db4f93",
         "universal": "2996024c1aab7bf871b68478c35acea1b854cd285fd752f0ceb119751463194d"
       }
+    },
+    {
+      "baseVersion": "1.12.14",
+      "url": "https://cdn.jsdelivr.net/gh/XFD123456/lx-music-apks@v{version}/lx-music-mobile-patch-{base}-to-{version}-{abi}.bin",
+      "newSha256": {
+        "arm64-v8a": "71ce9fffde8d5fb4074b72bebfee10b9e5e8b7cc24fdd7fc3f13d37e605b97d1",
+        "armeabi-v7a": "d8ad5d56139901678acf2cf20bb88f495cd7f209eb50c11aa553987519db4f93",
+        "universal": "2996024c1aab7bf871b68478c35acea1b854cd285fd752f0ceb119751463194d"
+      }
     }
   ],
   "patch": {
